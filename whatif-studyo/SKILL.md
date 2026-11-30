@@ -66,7 +66,11 @@ listesini ve `Dersler.md` içindeki `[kalıcı]` satırlarla birlikte en yeni 20
 önerirken ya da senaryo yazarken `Kullanilan-Konular.md` içindeki hiçbir öncülü tekrar etme.
 Alt ajan kullanıyorsan ilgili dersleri ve yasakları brifine koy; "deftere bak" deme.
 
-**Üretirken.** Senaryodan önce [TARZ-REHBERI.md](TARZ-REHBERI.md) dosyasının tamamını oku; Kural
+**Üretirken.** Shorts'ta senaryodan önce [MEKANIZMA-HIKAYESI.md](MEKANIZMA-HIKAYESI.md) dosyasının
+tamamını oku: gerçek mekanizma + kurgu mini hikâye, yedi vuruş, konuşulduğu gibi tek kelimelik
+altyazı, yolculuk eden kamera. TARZ-REHBERI ve SHORTS-FORMULU ile çeliştiği yerde o geçerlidir.
+Görüntüyü [DUNYA-MOTORU.md](DUNYA-MOTORU.md) ile kur; kapak ve yayın için [YAYIN.md](YAYIN.md).
+Uzun videoda senaryodan önce [TARZ-REHBERI.md](TARZ-REHBERI.md) dosyasının tamamını oku; Kural
 seti 0 (konu seçimi) her şeyden önce uygulanır. [URETIM.md](URETIM.md) adımlarını sırayla izle. **KAPI** işaretli yerlerde dur ve
 kullanıcıya göster. Kapılar dışında soru sorma; varsayılanı uygula ve bölüm notuna yaz. Shorts'ta
 senaryodan önce [SHORTS-FORMULU.md](SHORTS-FORMULU.md) dosyasının tamamını oku. Set, ışık,
@@ -80,6 +84,9 @@ Shorts'ta render'dan sonra `araclar/shorts_olcum.py` çalışır; FAIL veren Sho
 Kalite kontrol kareleri render'dan önce `shorts_olcum.py --kareler` ile ölçülür (görsel satırlar WARN).
 TARZ-REHBERI Kural seti 5'teki kontrol listesi tek tek işaretlenip bölüm notuna yazılır; biri
 "hayır" ise render yok. Altyazı grupları ve .srt `araclar/altyazi.py` ile üretilir.
+
+**Teslimde.** Her video için üç kapak adayı (`araclar/kapak.py`) ve yayın paketi (başlık,
+açıklama, etiketler, saat) [YAYIN.md](YAYIN.md) kurallarıyla hazırlanır. Yayın kullanıcının onayıyla.
 
 **Geri bildirim gelince.** Düzeltmeyi yap, aynı turda deftere yaz. Bir hata türü ilk kez
 görüldüyse `Dersler.md` içine bir kalite kuralı olarak ekle; aynı hata ikinci kez çıkarsa

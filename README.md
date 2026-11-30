@@ -21,9 +21,10 @@ eklentidir. Hafızayı AvenoxBeyin tutar, üretimi NöronAI Studio yapar.
 | **Tasarım** | Senaryodan karakter, mekân, oyunculuk ve ses brifi |
 | **Kadro** | Her bölüme özel karakterler; onayına sunulan kadro sayfası |
 | **Kurgu** | Three.js + Remotion ile çekimler, efektler, ses tasarımı; ışıklı 3B set içinde düz 2B karakter ([render reçetesi](whatif-studyo/RENDER-RECETESI.md), [sahne kiti](whatif-studyo/sahne-kiti/BENIOKU.md)) |
-| **Tarz** | Gerçek dünya konusu, kalıcı ana karakter, ters köşe ve döngü iskeleti, hızlı kurgu, gömülü kelime altyazısı ([tarz rehberi](whatif-studyo/TARZ-REHBERI.md)) |
+| **Tarz** | Shorts: kurgu mini hikâye içinde gerçek, kaynaklı bir mekanizma, yedi vuruş, yolculuk eden kamera, konuşulduğu gibi tek kelimelik altyazı ([mekanizma hikâyesi](whatif-studyo/MEKANIZMA-HIKAYESI.md)); uzun video: [tarz rehberi](whatif-studyo/TARZ-REHBERI.md) |
 | **Kalite** | Donma, siyah kare, havada duran nesne ve tekrar kontrolü; Shorts'ta hız, duraklama, ses yüksekliği, kurgu ve görsel (parlaklık, renklilik, detay) ölçümü |
-| **Render** | 4K uzun video ya da dikey Shorts ([Shorts formülü](whatif-studyo/SHORTS-FORMULU.md)) |
+| **Render** | 4K uzun video ya da dikey Shorts, 3B dünya motoru ([dünya motoru](whatif-studyo/DUNYA-MOTORU.md), [Shorts formülü](whatif-studyo/SHORTS-FORMULU.md)) |
+| **Yayın** | Her videoya üç kapak adayı, New York saatine göre takvim, Buffer ile Shorts otomasyonu ([yayın](whatif-studyo/YAYIN.md)) |
 | **Hafıza** | Konu, karakter, kütüphane kullanımı ve dersler kasana yazılır |
 
 ## Neden hafıza?

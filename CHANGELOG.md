@@ -1,5 +1,25 @@
 # Değişiklikler
 
+## 0.5.0 · 2026-11-30
+
+- **Mekanizma hikâyesi:** `whatif-studyo/MEKANIZMA-HIKAYESI.md`. Shorts'ın yeni yönü: kurgu bir mini
+  hikâye içinde gerçek, kaynaklı ve az bilinen bir mekanizma; mekanizma asla uydurulmaz (en az 2 kaynak,
+  bilgi tablosu). Kalıcı ana karakter kalktı. 9–14 kelimelik, nedeni saklayan kanca; yedi vuruş
+  (kanca, kurulum, alaycı, sakin kahraman, üç tırmanma, "You see,", alaycının üstüne inen ödül);
+  şimdiki zaman, 3,3–3,6 kelime/sn; konuşulduğu gibi yazılan, çoğu tek kelimelik altyazı (Archivo
+  Black); yolculuk eden kamera (ortalama çekim ≈ 4 sn, kesme yalnız yer/zaman değişiminde); ışık
+  hedefleri (parlaklık ≈ 40, gölge alanı ≈ %30, doygunluk ≈ %50). Referans kanalın 4 Short'unun
+  kodla ölçümünden. TARZ-REHBERI ve SHORTS-FORMULU ile çeliştiği yerde bu dosya geçerli.
+- **Dünya motoru:** `whatif-studyo/DUNYA-MOTORU.md` ve `motor/WorldComposer.tsx`. 3B çizgi film
+  dünyası + 2B karakter motorunun bağlanışı: fiber 9 + Remotion'da siyah kare veren
+  `@react-three/postprocessing` yerine kendi son işlem zinciri; `World` / `WorldHD` / `WorldPreview`
+  kompozisyonları; hikâye klasörü; kod kapıları ve kapıların göremediği eşyalar için temas sayfası
+  kuralı; uzaktan kabuk yokken bekçi `.cmd` ile render; ses zinciri.
+- **Kapak ve yayın:** `whatif-studyo/YAYIN.md` ve `araclar/kapak.py` (testleri `tests/test_kapak.py`).
+  Her videoya üç kapak adayı; New York saatine göre takvim (Shorts her gün 17:00, en güçlüsü cuma,
+  uzun video pazar 10:00); Buffer ile Shorts otomasyonu ve sınırları; yapay zekâ etiketi notları.
+- **SKILL.md** yeni dosyalara bağlandı.
+
 ## 0.4.0 · 2026-11-25
 
 - **Tarz rehberi:** `whatif-studyo/TARZ-REHBERI.md`. Ricks Clips'in en çok izlenen Reel'inin kare kare
