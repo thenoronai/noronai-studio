@@ -19,6 +19,24 @@ approval → Three.js + Remotion shots, effects and sound design → quality che
 black frames, floating objects, repetition) → 4K long-form or vertical Shorts render → everything
 learned is written back to your vault.
 
+Every video follows a style guide ([TARZ-REHBERI.md](whatif-studyo/TARZ-REHBERI.md), Turkish): real-world
+topics with sources, one recurring lead told in the third person, a decision → dream → false win →
+same-frame twist → real fact → loop spine, a cut every 1–1.5 s, and burned-in word captions
+(`whatif-studyo/altyazi/CaptionTrack.tsx`, `araclar/altyazi.py`).
+
+Shorts follow a measured formula ([SHORTS-FORMULU.md](whatif-studyo/SHORTS-FORMULU.md), Turkish):
+beat structure, narrator and Gemini TTS voice design, camera-led transitions, sound design,
+character expression and motion library, captions, publishing settings and numeric targets.
+`araclar/shorts_olcum.py` checks a finished Short against those targets and `araclar/ses_sec.py`
+designs and ranks narrator voices (both need FFmpeg and numpy).
+
+The look (flat 2D characters inside lit, densely dressed 3D sets) has a numeric recipe
+([RENDER-RECETESI.md](whatif-studyo/RENDER-RECETESI.md), Turkish) and working Three.js code in
+[`whatif-studyo/sahne-kiti/`](whatif-studyo/sahne-kiti/BENIOKU.md): eight light presets, a 2D character
+builder (costumes, hats, 12 expressions, soft shading), props and procedural textures, a post chain and a
+headless renderer for preview frames. `shorts_olcum.py --kareler` measures frames for brightness,
+contrast, colorfulness, dark area, detail and warm/cool variation against the reference band.
+
 ## The notebook
 
 | File | Keeps |
